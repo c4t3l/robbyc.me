@@ -56,7 +56,7 @@ jobs:
           name: public
           path: public
       - name: Sync files to hosting
-        uses: burnett01/rsync-deployments@v9
+        uses: burnett01/rsync-deployments@v10
         with:
           switches: -avzr --delete
           path: public/
